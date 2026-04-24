@@ -1,0 +1,28 @@
+/* TAG SELECTOR */
+body {
+    background-color: lightgray;
+    font-family: Arial;
+}
+
+/* CLASS SELECTOR */
+.nav {
+    color: blue;
+    margin-right: 10px;
+}
+
+/* ID SELECTOR */
+#title {
+    color: black;
+}
+
+header {
+    padding: 10px;
+}
+
+section {
+    margin-top: 20px;
+}
+
+aside {
+    padding: 10px;
+}
